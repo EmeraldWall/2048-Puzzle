@@ -1,0 +1,29 @@
+# Build output
+bin/
+obj/
+out/
+publish/
+*.apk
+*.aab
+
+# Visual Studio and other editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# Signing keys: never commit these
+*.keystore
+*.jks
+keystore.properties
+
+# Android SDK location and logs
+local.properties
+*.log
+
+# Test and tool output
+TestResults/
+preview/

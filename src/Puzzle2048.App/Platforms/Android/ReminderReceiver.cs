@@ -52,9 +52,6 @@ public class ReminderReceiver : BroadcastReceiver
 
     private static void CreateChannel(Context context)
     {
-        if (!OperatingSystem.IsAndroidVersionAtLeast(26))
-            return;
-
         var channel = new NotificationChannel(ChannelId, "Daily challenge", NotificationImportance.Default)
         {
             Description = "A daily reminder to play today's challenge",

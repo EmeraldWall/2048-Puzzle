@@ -55,8 +55,8 @@ public sealed class ChoreographerTicker : Java.Lang.Object, Choreographer.IFrame
             return;
         }
 
-        // Android 6 to 14: pick the fastest display mode at the current resolution for this window
-        if (!OperatingSystem.IsAndroidVersionAtLeast(23) || Platform.CurrentActivity?.Window is not { } window)
+        // Android 12 to 14: pick the fastest display mode at the current resolution for this window
+        if (Platform.CurrentActivity?.Window is not { } window)
             return;
         Display? display = view.Display;
         if (display?.GetMode() is not { } current)

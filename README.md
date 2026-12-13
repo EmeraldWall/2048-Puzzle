@@ -43,7 +43,7 @@ The game is made to be suitable for all ages. Its ads are set up for a family au
 
 ## Requirements
 
-- Android 7.0 or newer, on a 64-bit phone
+- Android 12 or newer, on a 64-bit phone
 - English
 
 ## Help

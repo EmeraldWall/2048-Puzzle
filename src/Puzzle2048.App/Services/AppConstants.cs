@@ -7,7 +7,7 @@ public static class AppConstants
     public const string RemoveAdsProductId = "remove_ads";
 
     // TODO: replace with your own support address before release
-    public const string SupportEmail = "support@example.com";
+    public const string SupportEmail = "social@hostinwork.com";
 
     public const string StoreUrlFormat = "https://play.google.com/store/apps/details?id={0}";
 }

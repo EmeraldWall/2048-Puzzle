@@ -48,7 +48,7 @@ The game is made to be suitable for all ages. Its ads are set up for a family au
 
 ## Help
 
-Use **Contact us** in the game's menu to get in touch.
+Use **Contact us** in the game's menu, or email [social@hostinwork.com](mailto:social@hostinwork.com).
 
 ## Credits
 

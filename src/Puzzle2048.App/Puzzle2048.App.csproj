@@ -12,9 +12,9 @@
     <!-- Identity -->
     <ApplicationTitle>2048 Puzzle</ApplicationTitle>
     <ApplicationId>com.emeraldwall.puzzle2048</ApplicationId>
-    <ApplicationDisplayVersion>3.0.0</ApplicationDisplayVersion>
+    <ApplicationDisplayVersion>1.0.0</ApplicationDisplayVersion>
     <!-- Must go up with every upload to Google Play -->
-    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationVersion>2</ApplicationVersion>
 
     <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">24.0</SupportedOSPlatformVersion>
   </PropertyGroup>
